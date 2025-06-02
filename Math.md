@@ -1,0 +1,1 @@
+In case you're interested in the mathematical background of this project, we're in ghe process of writing an article on this, so stay tuned!
